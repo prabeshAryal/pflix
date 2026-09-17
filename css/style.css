@@ -1333,11 +1333,13 @@ select:focus-visible,
     .details-layout {
         grid-template-columns: minmax(0, 1fr);
         justify-items: center;
-        gap: 1.75rem;
+        gap: 1.1rem;
+        margin-top: 0.75rem;
+        margin-bottom: 0;
     }
 
     .details-poster {
-        width: min(58vw, 220px);
+        width: min(48vw, 190px);
     }
 
     .details-copy {
@@ -1351,17 +1353,26 @@ select:focus-visible,
 
     .details-title {
         font-size: clamp(1.8rem, 9vw, 2.8rem);
+        margin-bottom: 0.5rem;
     }
 
     .details-plot {
         display: -webkit-box;
         overflow: hidden;
         -webkit-box-orient: vertical;
-        -webkit-line-clamp: 5;
+        -webkit-line-clamp: 3;
+        margin-bottom: 0.65rem;
+        font-size: 0.9rem;
+        line-height: 1.45;
+    }
+
+    .details-copy > .mb-5 {
+        margin-bottom: 0.75rem !important;
     }
 
     .play-button {
         width: min(100%, 280px);
+        min-height: 2.9rem;
     }
 
     .stream-player {
